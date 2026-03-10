@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Esdras Musans - Portfolio IA & Robotique</title>
+    <style>
+        /* Réinitialisation des marges et padding */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Police et couleurs */
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Barre latérale */
+        .sidebar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 100vh;
+            width: 250px;
+            background: linear-gradient(to bottom, #1e3c72, #2a5298);
+            color: white;
+            padding: 2rem 0;
+            z-index: 1000;
+        }
+
+        .sidebar-header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .sidebar-nav {
+            list-style: none;
+        }
+
+        .sidebar-nav li {
+            padding: 0.8rem 1.5rem;
+            transition: background-color 0.3s;
+        }
+
+        .sidebar-nav li:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+
+        .sidebar-nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        /* Contenu principal */
+        .main-content {
+            margin-left: 250px;
+            padding: 2rem;
+        }
+
+        /* En-tête */
+        .hero {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            padding: 4rem 2rem;
+            text-align: center;
+            margin-bottom: 2rem;
+            border-radius: 8px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M 10 0 L 0 0 0 10" fill="none" stroke="rgba%28255,255,255,0.1%29" stroke-width="0.5"/></pattern></defs><rect width="100" height="100" fill="url%28%23grid%29"/></svg>');
+            opacity: 0.3;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid rgba(255, 255, 255, 0.3);
+            margin: 0 auto 1rem;
+        }
+
+        /* Sections */
+        section {
+            background-color: white;
+            margin-bottom: 2rem;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #1e3c72;
+            margin-bottom: 1rem;
+            font-size: 1.8rem;
+        }
+
+        /* Compétences */
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .skill {
+            background-color: #e7f1ff;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            color: #1e3c72;
+            font-weight: 500;
+        }
+
+        /* Projets */
+        .project-card {
+            background-color: #f9f9f9;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            border-radius: 8px;
+            border-left: 4px solid #1e3c72;
+        }
+
+        .project-card h3 {
+            color: #1e3c72;
+            margin-bottom: 0.5rem;
+        }
+
+        /* Bouton */
+        .btn {
+            display: inline-block;
+            background-color: #1e3c72;
+            color: white;
+            padding: 0.6rem 1.2rem;
+            border-radius: 4px;
+            text-decoration: none;
+            margin-top: 1rem;
+            transition: background-color 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #2a5298;
+        }
+
+        /* Pied de page */
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            background-color: #1a252f;
+            color: white;
+            margin-left: 250px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Barre latérale -->
+    <div class="sidebar">
+        <div class="sidebar-header">
+            <h2>Esdras</h2>
+        </div>
+        <ul class="sidebar-nav">
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#apropos">À propos</a></li>
+            <li><a href="#competences">Compétences</a></li>
+            <li><a href="#projets">Projets</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Contenu principal -->
+    <div class="main-content">
+        <!-- Section Accueil -->
+        <section id="accueil" class="hero">
+            <div class="hero-content">
+                <img src="./WhatsApp Image 2026-03-10 at 13.39.10.jpeg" alt="Esdras Musans" class="profile-img">
+                <h1>Esdras Musans</h1>
+                <p>Génie en Intelligence Artificielle & Robotique</p>
+            </div>
+        </section>
+
+        <!-- Section À propos -->
+        <section id="apropos">
+            <h2>À propos de moi</h2>
+            <p>
+                Je suis diplômé en électricité et licencié en informatique, spécialisé dans le domaine de l’<strong>intelligence artificielle</strong> et du <strong>machine learning</strong>.
+                Passionné par la robotique, la création d’applications desktop et le design, je combine mes compétences en informatique et en électricité pour concevoir des solutions innovantes.
+            </p>
+            <p>
+                En tant qu’électricien, je suis spécialisé dans les montages bâtiments et industriels.
+                J’utilise des outils comme <strong>Figma</strong> pour la conception de projets web et <strong>Blender</strong> pour la modélisation 3D.
+            </p>
+        </section>
+
+        <!-- Section Compétences -->
+        <section id="competences">
+            <h2>Mes Compétences</h2>
+            <div class="skills-container">
+                <div class="skill">Intelligence Artificielle</div>
+                <div class="skill">Machine Learning</div>
+                <div class="skill">Robotique</div>
+                <div class="skill">Programmation Web</div>
+                <div class="skill">Montages Électriques</div>
+                <div class="skill">Figma</div>
+                <div class="skill">Python</div>
+                <div class="skill">JavaScript</div>
+                <div class="skill">Arduino</div>
+                <div class="skill">Blender</div>
+            </div>
+        </section>
+
+        <!-- Section Projets -->
+        <section id="projets">
+            <h2>Mes Projets</h2>
+            <div class="project-card">
+                <h3>Application Mobile avec Arduino</h3>
+                <p>Développement d’une application mobile connectée à un kit Arduino pour automatiser des tâches domestiques.</p>
+                <a href="#" class="btn">Voir le projet</a>
+            </div>
+            <div class="project-card">
+                <h3>Modèle de Machine Learning</h3>
+                <p>Conception d’un modèle de machine learning pour prédire [décrire l’objectif].</p>
+                <a href="#" class="btn">Voir le projet</a>
+            </div>
+        </section>
+
+        <!-- Section Contact -->
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>Email : esdras.musans@example.com</p>
+            <p>LinkedIn : <a href="#">lien vers LinkedIn</a></p>
+            <p>GitHub : <a href="#">lien vers GitHub</a></p>
+        </section>
+    </div>
+
+    <!-- Pied de page -->
+    <footer>
+        <p>&copy; 2026 Esdras Musans. Tous droits réservés.</p>
+    </footer>
+</body>
+</html>
